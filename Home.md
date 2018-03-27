@@ -13,3 +13,5 @@ Fortsatte med projektbeskrivningen. La till filstruktur och ER-diagram.
 Hade lite problem med er-diagramet då relationerna är svåra för mig men löste det efter ett tag, förhoppningsvis.
 ### Nästa gång:
 Inom det kommande dagarna hoppas jag att bli klar med projektbeskrivningen helt och sedan kunna påbörja inloggnings-funktionen. 
+## 2018-03-27
+### Idag: Gjorde klart projektbeskrivningen, dock glömde jag att lägga in databasen i filstrukturen. Sedan började jag på inloggningen.
