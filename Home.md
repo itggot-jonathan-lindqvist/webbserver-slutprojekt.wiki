@@ -14,4 +14,9 @@ Hade lite problem med er-diagramet då relationerna är svåra för mig men lös
 ### Nästa gång:
 Inom det kommande dagarna hoppas jag att bli klar med projektbeskrivningen helt och sedan kunna påbörja inloggnings-funktionen. 
 ## 2018-03-27
-### Idag: Gjorde klart projektbeskrivningen, dock glömde jag att lägga in databasen i filstrukturen. Sedan började jag på inloggningen.
+### Idag: 
+Gjorde klart projektbeskrivningen, dock glömde jag att lägga in databasen i filstrukturen. Sedan började jag på inloggningen och registrering av konton, det som saknas är det faktumet att man inte kan skapa konton än. Det är alltså inte kopplat till databasen. Gjorde även lite CSS.
+### Det svåra: 
+Inga direkta problem idag då det var simpla grejer som gjordes, glömde dock av simpla saker såsom hur man länkar css men löste det snabbt. Annars var det bara små problem med css så inget viktigt som kan påverka funktionerna.
+### Nästa gång:
+Koppla databasen så man faktiskt kan göra konton. Påbörja även "Home" vyn eventuellt "My Profile" också.
