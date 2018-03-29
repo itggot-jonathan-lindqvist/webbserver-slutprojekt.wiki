@@ -20,3 +20,10 @@ Gjorde klart projektbeskrivningen, dock glömde jag att lägga in databasen i fi
 Inga direkta problem idag då det var simpla grejer som gjordes, glömde dock av simpla saker såsom hur man länkar css men löste det snabbt. Annars var det bara små problem med css så inget viktigt som kan påverka funktionerna.
 ### Nästa gång:
 Koppla databasen så man faktiskt kan göra konton. Påbörja även "Home" vyn eventuellt "My Profile" också.
+## 2018-03-28
+### Idag: 
+Koppla som bestämt innan databasen med hemsidan så att man faktiskt kan göra ett konto. Dock kunde jag inte fortsätta vidare med "Home" eller "My Profile". Gjorde lite CSS till sidan också men inte mycket alls, gjorde även lite felhantering för skapandet av ett konto men funkar inte till 100%.
+### Det svåra:
+Hade först problem med att databasen inte kunde hittas men problemet låg i att jag inte hade "sqlite3" gem:en. Efter att jag la till det löste sig det. Problem som inte riktigt har löst sig än men är inte viktigt för sidan är felhanteringen för registrering. Vet inte vad det beror på.
+### Nästa gång:
+Jobba vidare med "Home" samt kanske implementera ett global chatt med hjälp av websockets. Eller förbättra koden genom moduler.
