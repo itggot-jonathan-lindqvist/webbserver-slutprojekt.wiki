@@ -27,3 +27,10 @@ Koppla som bestämt innan databasen med hemsidan så att man faktiskt kan göra 
 Hade först problem med att databasen inte kunde hittas men problemet låg i att jag inte hade "sqlite3" gem:en. Efter att jag la till det löste sig det. Problem som inte riktigt har löst sig än men är inte viktigt för sidan är felhanteringen för registrering. Vet inte vad det beror på.
 ### Nästa gång:
 Jobba vidare med "Home" samt kanske implementera ett global chatt med hjälp av websockets. Eller förbättra koden genom moduler.
+## 2018-03-29
+### Idag:
+Idag blev jag klar faktiskt klar med projektbeskrivningen (hoppas jag), det som behövdes fixas var motivering till filstrukturen. Sedan gav jag mig på att fixa en snygg/smidig meny till sidan. Efter det fixa jag model/module fil som sköter koden som kommunicerar med databasen, alltså städade jag upp lite i koden. 
+### Det svåra:
+Menyn blev helt misslyckad och får lösas senare, försökte lite saker som jag inte var bekväm med men får kö på något simplare. Sedan ville "module" fungera helt i början men det var på grund av ett simpelt misstag med argument som jag missade först. 
+### Nästa gång:
+Gör "Home" sidan...
