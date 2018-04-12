@@ -34,3 +34,10 @@ Idag blev jag klar faktiskt klar med projektbeskrivningen (hoppas jag), det som 
 Menyn blev helt misslyckad och får lösas senare, försökte lite saker som jag inte var bekväm med men får kö på något simplare. Sedan ville "module" fungera helt i början men det var på grund av ett simpelt misstag med argument som jag missade först. 
 ### Nästa gång:
 Gör "Home" sidan...
+## 2018-03-29
+### Idag:
+Idag lyckades jag göra en fungerande NAV men den är inte lika snygg, nästa steg var att lära mig websockets för att skapa en globalchatt på första sidan. Lyckades inte. Följde först en guide med json och php, sen försökte jag med en helt annan websocket, denna funka inte heller.
+### Det svåra:
+Fick inte websockets att fungera. Först förstodd jag inte json eller php. Sedan med den andra websocket krashcar hela programmet. Får även massa errors. Vet inte varför.
+### Nästa gång: 
+Försök lösa problem med websocekts. Eller skapa ett eget system för en chatt.
