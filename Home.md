@@ -40,4 +40,11 @@ Idag lyckades jag göra en fungerande NAV men den är inte lika snygg, nästa st
 ### Det svåra:
 Fick inte websockets att fungera. Först förstodd jag inte json eller php. Sedan med den andra websocket krashcar hela programmet. Får även massa errors. Vet inte varför.
 ### Nästa gång: 
-Försök lösa problem med websocekts. Eller skapa ett eget system för en chatt.
+Försök lösa problem med websockets. Eller skapa ett eget system för en chatt.
+## 2018-04-18
+### Idag: 
+Det jag gjorde idag var att jag skräpade websockets iden och kör på ett mer "budget" sätt och skapar ett eget system. Skapa en mallar för princip allt, nästan allt.
+### Det svåra:
+Fick iden förklarad för mig av David och förstår inte helt hur det ska fungera. Vet inte hur jag ska bygga upp allt för att kommunikationen mellan sidor och servrar ska bli rätt. Sedan ska jag förstå ".load()" också, aldrig använt innan.
+### Nästa gång:
+Målet är att få förståelse och skapa minst en global chatt. Samt om tid på något vänster blir över skapa sidan för profiler.
