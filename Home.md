@@ -48,3 +48,10 @@ Det jag gjorde idag var att jag skräpade websockets iden och kör på ett mer "
 Fick iden förklarad för mig av David och förstår inte helt hur det ska fungera. Vet inte hur jag ska bygga upp allt för att kommunikationen mellan sidor och servrar ska bli rätt. Sedan ska jag förstå ".load()" också, aldrig använt innan.
 ### Nästa gång:
 Målet är att få förståelse och skapa minst en global chatt. Samt om tid på något vänster blir över skapa sidan för profiler.
+## 2018-04-19
+### Idag:
+Idag påbörjade jag ett helvete av requests till databasen och sidor som ska få rätt information. Det jag gjorde är att jag ska ha flera olika chattrum för användaren och för detta behöver jag läsa in alla chattrum som den användaren är med. Det blev problematisk, återkommer. Så allt jag gjort har varit att fixa requests och routes.
+### Det svåra:
+Det svåra är att få en bra förståelse för hur allt ska fungera men det kan vara jag som övertänkt saker eller antar att jag kan göra mer än vad jag kan. Mina reqests funkar inte heller rikitgt men det beror på att jag retunera det som en hash, så det är löst. Men fick error som jag inte vet vad det beror på.
+### Nästa gång:
+Fixa error. Kontaktlista. Skapa chattrum. Lista alla chattrum.
