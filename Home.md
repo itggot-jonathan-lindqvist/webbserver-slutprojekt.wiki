@@ -55,3 +55,9 @@ Idag påbörjade jag ett helvete av requests till databasen och sidor som ska f�
 Det svåra är att få en bra förståelse för hur allt ska fungera men det kan vara jag som övertänkt saker eller antar att jag kan göra mer än vad jag kan. Mina reqests funkar inte heller rikitgt men det beror på att jag retunera det som en hash, så det är löst. Men fick error som jag inte vet vad det beror på.
 ### Nästa gång:
 Fixa error. Kontaktlista. Skapa chattrum. Lista alla chattrum.
+## 2018-04-21
+### Idag:
+Idag fixade jag error meddelandet, problemet hade något med hashen att göra men det är löst nu. Senare påbörja jag implementeringen av ".load()", tror jag laddar in jquery fel. Också övervägt om kontaktlista ska finnas eller inte.
+### Det svåra: 
+Tog tid att lösa problemet. Samt vet jag inte riktigt hur det fungerar med .load().
+### Få chattrum att fungera. Skapa adminpowers sidan.
