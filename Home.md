@@ -60,4 +60,12 @@ Fixa error. Kontaktlista. Skapa chattrum. Lista alla chattrum.
 Idag fixade jag error meddelandet, problemet hade något med hashen att göra men det är löst nu. Senare påbörja jag implementeringen av ".load()", tror jag laddar in jquery fel. Också övervägt om kontaktlista ska finnas eller inte.
 ### Det svåra: 
 Tog tid att lösa problemet. Samt vet jag inte riktigt hur det fungerar med .load().
-### Få chattrum att fungera. Skapa adminpowers sidan.
+### Nästa gång:
+Få chattrum att fungera. Skapa adminpowers sidan.
+## 2018-04-23
+### Idag:
+Det var tanken att försöka lösa ett error meddelande jag fick med onload och jquery, löste det inte. Dock fortsatte jag vidare med att skapa /adminpowers. Det lyckades jag med.
+### Det svåra:
+Forutom att inte förstå varför jag får ett error meddelande var det inget svårt. Fick ett annat error meddelande till /adminpowers dock var det för att jag inte hade en funktion som uppdaterade user_value i databasen. Löste det snabbt.
+### Nästa gång:
+Återigen försöka lösa error-meddelandet.
