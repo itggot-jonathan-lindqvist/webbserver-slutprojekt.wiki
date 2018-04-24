@@ -69,3 +69,10 @@ Det var tanken att försöka lösa ett error meddelande jag fick med onload och 
 Forutom att inte förstå varför jag får ett error meddelande var det inget svårt. Fick ett annat error meddelande till /adminpowers dock var det för att jag inte hade en funktion som uppdaterade user_value i databasen. Löste det snabbt.
 ### Nästa gång:
 Återigen försöka lösa error-meddelandet.
+## 2018-04-24
+### IDAG:
+Idag gjordes en hel del. Löste problemet, typ. Måste ha hela url:en, alltså alla siffror etc. Vet inte hur jag ska göra det för just nu behöver jag manuellt ändra det varje gång. Sedan påbörja arbetet på "Friends", upptäckte att jag inte tänkt igenom vän iden riktigt, hade inte förberett för att ha vänner på sidan. Istället listas alla användare upp på sidan och sedan ska man kunna söka bland dom. Efter det ska man kunna klicka på dom och tas till deras profil där man kan börja en chatt med dom och om man är admin ska man kunna banna dm också.
+### Det svåra: 
+Vet som sagt inte hur jag ska lösa mitt problem med url:en, vet vad problemet är men inte lösningen. Sedan har jag ett problem med sök funktionen när man ska söka efter användare på sidan. Får error om att string är nil, vilken den inte bör vara.
+### Nästa gång: 
+Försöka lösa URL problemet. Fixa error med sökfunktionen. Starta chatt funktion / banna alternativ för admin.
