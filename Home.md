@@ -76,3 +76,10 @@ Idag gjordes en hel del. Löste problemet, typ. Måste ha hela url:en, alltså a
 Vet som sagt inte hur jag ska lösa mitt problem med url:en, vet vad problemet är men inte lösningen. Sedan har jag ett problem med sök funktionen när man ska söka efter användare på sidan. Får error om att string är nil, vilken den inte bör vara.
 ### Nästa gång: 
 Försöka lösa URL problemet. Fixa error med sökfunktionen. Starta chatt funktion / banna alternativ för admin.
+## 2018-04-26
+### Idag:
+Fixade error med både URL:en och sökfunktionen. Påbörjade även chatten, kan skriva ut meddelande till chatten dock kan man inte se vem som skrev meddelandet. Gjorde om en del kod för att påbörjade att fixa detta. Sedan lite på profil delen där man kan börja en chatt. Sedan gjorde om lite i databasen för att göra det bättre.
+### Det svåra:
+Vet inte hur jag ska koppla meddelande med rätt person i självaste chatten. Har kopplingen i databasen men inte i chatten. Sedan måste jag ge namn till alla chattrum som ska bestå av namnen av deltagarna, vet inte riktigt hur än. Måste även göra att vemsomhelst inte kan komma in i alla chattrum.
+### Nästa gång: 
+Fixa starta chatt med någon. Namn på chattrum och om jag hinner så ska man se vem som skriver vad.
