@@ -83,3 +83,10 @@ Fixade error med både URL:en och sökfunktionen. Påbörjade även chatten, kan
 Vet inte hur jag ska koppla meddelande med rätt person i självaste chatten. Har kopplingen i databasen men inte i chatten. Sedan måste jag ge namn till alla chattrum som ska bestå av namnen av deltagarna, vet inte riktigt hur än. Måste även göra att vemsomhelst inte kan komma in i alla chattrum.
 ### Nästa gång: 
 Fixa starta chatt med någon. Namn på chattrum och om jag hinner så ska man se vem som skriver vad.
+## 2018-04-28
+### Idag:
+Idag gjorde jag inte jättemycket men fixade ett error när man går in på en users sida. Sedan fixade jag knapparna till att börja chatta och att banna användare, dock vet jag inte till hundra om de kommer att fungera sedan gjorde jag routsen men inget i dom.
+### Det svåra: 
+Inga problem idag då jag inte gjorde särskilt mycket.
+### Nästa gång:
+En kompis upptäckte ett problem med sidan sist gång då man kunde skapa ett konto utan att fylla i något och med blanksteg också. Måste fixa så man inte kan göra det. Sedan fixa routesen så att man kan starta en chatt och banna användare. Sedan måste jag auktorisera användare för många delar av hemsidan. Efter detta är det lite finlir så borde allt vara klart.
