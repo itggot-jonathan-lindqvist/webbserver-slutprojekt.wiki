@@ -97,3 +97,10 @@ Fixade så man kan banna/ta bort användare. Tar bort dom helt. Fixa så man kan
 Först när man banna en person tog den bort alla chattrum men fixa det. Sedan tog den inte bort alla meddelande med den personen men bör vara fixat nu.
 ### Nästa gång:
 Detta är inte just en lista för nästa gång nu utan en lista på saker som är kvar totalt. Så samma sak som sist; En kompis upptäckte ett problem med sidan sist gång då man kunde skapa ett konto utan att fylla i något och med blanksteg också. Sedan måste jag auktorisera användare för många delar av hemsidan. Efter detta är det lite finlir så borde allt vara klart. Sedan ännu en sak när man är i ett chattrum vet man inte vem som skrivit vad så måste fixa det med.
+## 2018-04-30
+### Idag:
+Idag fixa jag grejen med att man kan göra ett konto med blanksteg och inget. Sedan har jag tyyyyyyyyyyyp gjort att namnet syns innan meddelandet. 
+### Det svåra:
+Hade lite problem med att formulera if statements till lösenord och användarnamn men löste sig (var segt). Sedan var det enorma problem som jag inte riktigt vet om jag löst än till att visa namnet framför meddelandet. Får det att funka just nu för ett specifikt rum. 
+### Nästa gång:
+Lite finlir så borde allt vara klart. Typ ännu en sak när man är i ett chattrum vet man inte vem som skrivit vad så måste fixa det med.
