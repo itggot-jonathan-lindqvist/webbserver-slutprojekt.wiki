@@ -104,3 +104,10 @@ Idag fixa jag grejen med att man kan göra ett konto med blanksteg och inget. Se
 Hade lite problem med att formulera if statements till lösenord och användarnamn men löste sig (var segt). Sedan var det enorma problem som jag inte riktigt vet om jag löst än till att visa namnet framför meddelandet. Får det att funka just nu för ett specifikt rum. 
 ### Nästa gång:
 Lite finlir så borde allt vara klart. Typ ännu en sak när man är i ett chattrum vet man inte vem som skrivit vad så måste fixa det med.
+## 2018-05-01
+### Idag:
+Inte super mycket gjort men det var nödvändigt. Fixade registrering då det var formulerat fel, sedan upptäckte jag att jag inte kunde logga ut så la till det. Sedan fixa ett problem där man först kunde se andras chattrum sedan kunde man bara se några av sina egna. Sen finslipa jag lite på chatten för den såg horribel ut.
+### Det svåra: 
+Inget super svårt utan mer frustrerande. Register if statements var formulerade fel och var tvungna att ändra på dom. Sedan problemet med chattrummen låg i SQL delen då jag hade skrivit fel, skrev "user_1 OR user_2 =?" när det ska vara "user_1 =? OR user_2 =?". 
+### Nästa gång:
+Auktorisera användare för många delar av hemsidan och finlir!
