@@ -111,3 +111,10 @@ Inte super mycket gjort men det var nödvändigt. Fixade registrering då det va
 Inget super svårt utan mer frustrerande. Register if statements var formulerade fel och var tvungna att ändra på dom. Sedan problemet med chattrummen låg i SQL delen då jag hade skrivit fel, skrev "user_1 OR user_2 =?" när det ska vara "user_1 =? OR user_2 =?". 
 ### Nästa gång:
 Auktorisera användare för många delar av hemsidan och finlir!
+## 2018-05-02
+### Idag:
+Idag jobbade jag mycket med att fixa fel på sida, dessa fel innefatta att error meddelande för användaren vissas när hen registrerar sig utan att de gjort något fel. Profil sidan funkade inte alls (länken alltså), man kunde starta två olika chattrum med en person beroende på vem som började chatten, man kunde inte heller ha blanksteg i sitt lösenord. Sedan fixa jag även så att man inte kan ta sig in i ett chattrum som inte tillhör användaren (genom url:en). Finns även ett problem som jag inte vet hur jag ska lösa då sidan inte refeshas (meddelandena iaf).
+### Det svåra: 
+Hade problem med att auktorisera användarna för chattrummen, först var del fel typ av värde (string, integer etc) sedan tog den bort en från chattrummet om man var med i det, så var tvungen att flippa på lite kod så löste det sig. Sen har jag inte löst refresh problemet. 
+### Nästa gång: 
+Refrsh problem och auktorisera för att bli admin.
