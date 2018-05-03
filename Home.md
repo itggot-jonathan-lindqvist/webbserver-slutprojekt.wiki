@@ -118,3 +118,10 @@ Idag jobbade jag mycket med att fixa fel på sida, dessa fel innefatta att error
 Hade problem med att auktorisera användarna för chattrummen, först var del fel typ av värde (string, integer etc) sedan tog den bort en från chattrummet om man var med i det, så var tvungen att flippa på lite kod så löste det sig. Sen har jag inte löst refresh problemet. 
 ### Nästa gång: 
 Refrsh problem och auktorisera för att bli admin.
+## 2018-05-03
+### Idag: 
+Massa error fixande, hade några som testade sidan och de hittade massa problem med att göra konton och logga in. Sedan gjorde jag /adminpowers lite med säker då man måste logga in igen för att få admin. Sedan ändrade jag lite i projektbeskrivningen lite, sekvensdiagram och er-diagram. 
+### Det svåra: 
+Hade massa problem med att lösa allt möjliga problem till register och login, begränsade till a-z och 0-9 sedan max 12 karaktärer. Sedan var jag tvungen att lista ut varför man fick error på login, eller jag visste men var svårt att fixa då jag inte visste exakt hur.
+### Nästa gång:
+Fixa så jag har en många till många relation i databasen så jag kan få A :(
