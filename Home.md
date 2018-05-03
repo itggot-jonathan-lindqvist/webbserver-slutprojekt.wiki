@@ -124,4 +124,4 @@ Massa error fixande, hade några som testade sidan och de hittade massa problem 
 ### Det svåra: 
 Hade massa problem med att lösa allt möjliga problem till register och login, begränsade till a-z och 0-9 sedan max 12 karaktärer. Sedan var jag tvungen att lista ut varför man fick error på login, eller jag visste men var svårt att fixa då jag inte visste exakt hur.
 ### Nästa gång:
-Fixa så jag har en många till många relation i databasen så jag kan få A :(
+Inget :) :neckbeard: 
